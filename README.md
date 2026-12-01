@@ -32,8 +32,10 @@
 - 💻 **Founder & Innovator** – *SANTRUPTHI* (Patent Published)
 - 💻 **Founder & Innovator** – *DHARMAJYOTI* (Patent Published)
 - 💻 **Founder & Innovator** – *KAVACH* (Patent Published)  
-- 💻 **Founder & Innovator** – *AAHAR* (Patent Published)   
-- 🛰 **Hackathon Enthusiast** – Represented India in **YESIST12 Malaysia 2025**  
+- 💻 **Founder & Innovator** – *AAHAR* (Patent Published)
+- 💻 **Founder & Innovator** – *BHOOMI* (Patent Published) 
+- 💻 **Founder & Innovator** – *GRUJAPRAVESHA* (Patent Published)   
+- 🛰 **Hackathon Enthusiast** – Represented India in **YESIST12 Malaysia 2025** and **YESIST12 Indonesia 2026** 
 - 🛠️ **Solution Architect** – Building **AI & IoT-based prototypes** for health, legal, and agriculture domains  
 - 🌍 **Civic Tech Builder** – Projects for sustainability, inclusivity, and public good
 -  🏆 ** Winner** - Techgyan Associated with IISC on the topic "Chat GPT and AI Tools". 
@@ -63,6 +65,7 @@
 - 🏅 *KAVACH* – Published Patent (2026).
 - 🏅 *AAHAR* – Published Patent (2026).
 - 🏅 *BHOOMI* – Published Patent (2026).
+- 🏅 *GRUHAPRAVESHA* – Published Patent (2026).
 - 📖 Research on **AI-powered IoT systems for healthcare and safety**  
 - ✍️ IEEE-style papers on **Smart Agro-Edge** and **SafeBite** under preparation  
 
@@ -71,9 +74,11 @@
 ## 🏆 Competitions & Hackathons  
 
 - 🥇 **Karnataka Youth Icon awawrd 2026** – Recognized as a **Icon** student for the best curricular and co-curricular activities.
-- 🥇 **Rabindra Ratna Puraskar 2026** – Recognized by Ministry of Corporate Affairs.  
+- 🥇 **Rabindra Ratna Puraskar 2026** – Recognized by Ministry of Corporate Affairs.
+- 🥇 **YESIST12 Indonesia 2026** – Recognized Global Track Innovator.
 - 🥇 **YESIST12 Malaysia 2025** – Recognized Global Track Innovator.
 - 🥇 Winner of **Infothon 2026**.
+- 🥇 Winner of **Vibeathon 2026**.
 - 🥇 Winner of **Fusion X 2026**.
 - 🛩 **HAL Aerothon 2025** – Shortlisted Solution Architect (Option 2).    
 - 🥈 **Amazon GenAI Electronics Challenge** – 2nd Runner-up.
