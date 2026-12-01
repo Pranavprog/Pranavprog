@@ -209,15 +209,18 @@
 </p>
 ---
 
-## 📊 GitHub Analytics  
 
-![](https://github-readme-stats.vercel.app/api?username=Pranavprog&theme=radical&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pranavprog&theme=radical&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavprog&theme=radical&hide_border=false&layout=compact)  
+## 📊 GitHub Analytics
 
-🏆 **Trophies**  
-![](https://github-profile-trophy.vercel.app/?username=pranav9535&theme=onedark&no-frame=true&no-bg=false&margin-w=4)  
-<img src="C:\Users\Admin\Downloads\WhatsApp Image 2026-05-19 at 06.53.03.jpeg">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pranavprog&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=Pranavprog&theme=radical&hide_border=false&timezone=Asia%2FKolkata)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavprog&theme=radical&hide_border=false&layout=compact)
+
+## 🏆 Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Pranavprog&theme=onedark&no-frame=true&no-bg=false&margin-w=4)
 
 ---
 
