@@ -16,7 +16,7 @@
 
 🎓 **B.E. in Information Science Engineering (IoT Specialization)**  
 *Vidyavardhaka College of Engineering, Mysuru*  
-- CGPA: **9.57**  
+- CGPA: **9.6**  
 - Google Student Ambassador 🌐
 - Aspire Institute Student Ambassador 🌐   
 - Smart India Hackathon Participant.
